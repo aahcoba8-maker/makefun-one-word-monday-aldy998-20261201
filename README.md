@@ -1,6 +1,8 @@
 # One Word Monday
 
 ![badge](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92.svg)
+![rank](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/aahcoba8-maker/makefun-one-word-monday-aldy998-20261201/rank.svg)
+![reward](https://make.fun/badge/u-aldy998-one-word-monday-5ee29a92/aahcoba8-maker/makefun-one-word-monday-aldy998-20261201/reward.svg)
 
 [Leaderboard](https://make.fun/bounty/u-aldy998-one-word-monday-5ee29a92)
 
